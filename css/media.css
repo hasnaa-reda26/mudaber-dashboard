@@ -1,0 +1,207 @@
+@media (max-width: 1200px){
+
+    .second-table-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .payment-section{
+        grid-column: 1 / -1;
+    }
+
+    .table-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .transactions,
+    .monthly-bills,
+    .activities{
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+}
+
+@media (max-width: 992px){
+
+    .sidebar{
+        width: 90px;
+        padding: 20px 10px;
+    }
+
+    .main-content{
+        width: calc(100% - 90px);
+        margin-right: 90px;
+    }
+
+    .T-logo h2,
+    .T-logo p,
+    .main li span,
+    .actions h4,
+    .actions span{
+        display: none;
+    }
+
+    .T-logo{
+        justify-content: center;
+    }
+
+    .main li,
+    .actions div{
+        justify-content: center;
+    }
+
+    .header{
+        flex-direction: column;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .topbar{
+        justify-content: space-between;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .main-content{
+        padding: 15px;
+    }
+
+    .boxes{
+        grid-template-columns: 1fr;
+    }
+
+    .second-table-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .salary,
+    .mid-col,
+    .payment-section{
+        width: 100%;
+    }
+
+    .header{
+        padding: 18px;
+    }
+
+    .box,
+    .payment-section,
+    .salary,
+    .incom-1{
+        padding: 18px;
+    }
+
+    .bills-content{
+        grid-template-columns: 1fr;
+    }
+
+    .box-contaner h3{
+        font-size: 28px;
+    }
+
+    .h2 h2{
+        font-size: 28px;
+    }
+
+}
+
+@media (max-width: 600px){
+
+    .sidebar{
+        display: none;
+    }
+
+    .main-content{
+        width: 100%;
+        margin-right: 0;
+        padding: 12px;
+    }
+
+    .header{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .left-side{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topbar{
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .person{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .transactions{
+        overflow-x: auto;
+    }
+
+    table{
+        min-width: 750px;
+    }
+
+    .thd-part{
+        overflow-x: auto;
+        gap: 25px;
+        justify-content: flex-start;
+    }
+
+    .bar-group{
+        min-width: 70px;
+    }
+
+    .visa-info{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 400px){
+
+    .logo-icon{
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+    }
+
+    .box-contaner{
+        padding: 20px;
+    }
+
+    .box-contaner h3{
+        font-size: 24px;
+    }
+
+    .title h2{
+        font-size: 16px;
+    }
+
+    .visa-card{
+        padding: 20px;
+    }
+
+    .visa-card h1{
+        font-size: 16px;
+    }
+
+    .account-item{
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .account-right{
+        width: 100%;
+    }
+
+}
